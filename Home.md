@@ -1,8 +1,5 @@
 
-# Recording Multiple Streams concurrently
-
-
-## Network setup
+# Network setup
 
 1. Connect the Musical isntruments, BCI, and MR headset to the computer.
 2. Connect all coomputers to the a local network.
@@ -11,7 +8,7 @@
 
 
 
-## Connecting Unicorn BCI interface
+# Connecting Unicorn BCI interface
 
 First we have to ensure that the BCI is connected and the signals are good. These instructions are for the Unicorn BCI from gTec.
 
@@ -34,9 +31,9 @@ First we have to ensure that the BCI is connected and the signals are good. Thes
 5. Once you have confirmed that the BCI is connected and all connections are good, close _**Unicorn Suite Hybrid Black**_
 
 
----
----
-## Recording Multiple streams of Data
+
+
+# Recording Multiple streams of Data
 
 We use LSL streams to record the data with time stamps. **LabRecorder is used for the actual recording**. There are 3 other applications that act as bridges, plus a controller which should **only** run on the master. 
 
@@ -46,8 +43,8 @@ We use LSL streams to record the data with time stamps. **LabRecorder is used fo
 
 You need to clone this repo, which includes all the software for recording.
 
----
-### Controller
+
+## Controller
 
 **This application is required to start and stop the recordings on all devices simultaneously. THIS SHOULD ONLY RUN ON THE MASTER COMPUTER**
 
@@ -76,8 +73,8 @@ This situation can happen due to issues in the network, or if the firewalls bloc
     2. Ask the musicians to play a single note together, such that the streams may be synchronized later.
 
 
----
-### Audio Bridge
+
+## Audio Bridge
 
 The audio bridge will convert the audio into LSL streams to be saved and synchronized.
 
@@ -96,8 +93,8 @@ The audio bridge will convert the audio into LSL streams to be saved and synchro
 
 
 
----
-### OSC Bridge
+
+## OSC Bridge
 
 The OSC bridge will convert the OSC into LSL streams to be saved and synchronized.
 **There is a bug in the system. Once you Stop the server, you need to close and re-open the OSC Bridge**
@@ -116,8 +113,8 @@ The OSC bridge will convert the OSC into LSL streams to be saved and synchronize
     ![alt text](https://github.com/ns2max/musmet_recording/blob/main/img/osc.png)
 
 
----
-### Unicorn Bridge
+
+## Unicorn Bridge
 
 1. Select **4-START_unicorn-bridge.bat** 
 
@@ -138,8 +135,8 @@ The OSC bridge will convert the OSC into LSL streams to be saved and synchronize
 
 
 
----
-### LabRecorder
+
+## LabRecorder
 
 1. Select **1-START_LabRecorder.bat** 
 
@@ -169,6 +166,8 @@ You can choose to use this framework, or uncheck the BIDS checkbox. _This settin
 
 
 
+
+## All apps view
 
 If all steps were followed corectly, you will see the windows as shown below:
 
